@@ -1,0 +1,5 @@
+-c constraints.txt
+fractal-defi @ https://github.com/Logarithm-Labs/fractal-defi/archive/5a2812054f9fba669c6c829f9d8b4b9ed7cc0586.zip
+matplotlib
+numpy
+requests

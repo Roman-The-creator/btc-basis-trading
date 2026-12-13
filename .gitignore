@@ -1,0 +1,17 @@
+.venv*/
+__pycache__/
+*.pyc
+.env*
+*.log
+*.json
+*.csv
+*.pdf
+*.typ
+*.html
+*.zip
+*.png
+*.svg
+*.ipynb
+paper/
+figures/
+btc-strategy/results_2025/
