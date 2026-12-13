@@ -6,6 +6,7 @@ __pycache__/
 *.json
 *.csv
 *.pdf
+!/btc-margin.pdf
 *.typ
 *.html
 *.zip
